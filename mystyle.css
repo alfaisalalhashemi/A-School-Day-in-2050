@@ -1,0 +1,10 @@
+
+body{
+    background-color: rgb(200, 227, 249);
+}
+
+
+
+img,video{
+    border-radius: 12px; border: solid; margin: auto;display: block;
+}
